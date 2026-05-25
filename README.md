@@ -68,17 +68,17 @@ Participating in structured digital collaboration and volunteer-based initiative
 
 ---
 
-## GitHub Activity
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=VARMAD07&theme=dark&layout=compact)
-
----
-
 ## Connect
 
 - LinkedIn: https://linkedin.com/in/hammadfaridi07
 - ORCID: https://orcid.org/0009-0002-3228-3335
 - Email: hammadfaridi713@gmail.com
+
+  ---
+
+## GitHub Activity
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=VARMAD07&theme=dark&layout=compact)
 
 ---
 
