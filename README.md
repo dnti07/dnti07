@@ -78,7 +78,7 @@ Participating in structured digital collaboration and volunteer-based initiative
 
 ## GitHub Activity
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=VARMAD07&theme=dark&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=dnti07&theme=dark&layout=compact)
 
 ---
 
