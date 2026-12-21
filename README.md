@@ -23,8 +23,8 @@ Each image opens a working browser edition. The source links include setup instr
 <td width="50%" valign="top">
 <a href="https://dnti07.github.io/resume/studio/halim.html"><img src="https://raw.githubusercontent.com/dnti07/halim-nexus-ai/main/docs/preview.jpg" alt="Halim Nexus learning desk and illustrated observatory"></a>
 <h3>01 &nbsp; Halim Nexus AI</h3>
-<p>Take a short quiz, review the reasoning behind each answer and see the same result in a guardian report.</p>
-<a href="https://dnti07.github.io/resume/studio/halim.html">Try V2</a> · <a href="https://github.com/dnti07/halim-nexus-ai">Source</a> · <a href="https://github.com/dnti07/halim-nexus-ai/tree/v1-original">Version 1</a>
+<p>Ask a tutor that runs on your device. Practise a tricky step, finish a quiz and see the result in a guardian report.</p>
+<a href="https://dnti07.github.io/resume/studio/halim.html#tutor">Try V3</a> · <a href="https://github.com/dnti07/halim-nexus-ai/tree/v2-original">Version 2</a> · <a href="https://github.com/dnti07/halim-nexus-ai">Source</a> · <a href="https://github.com/dnti07/halim-nexus-ai/tree/v1-original">Version 1</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://dnti07.github.io/resume/studio/study.html"><img src="https://raw.githubusercontent.com/dnti07/study-sync-engine/main/docs/preview.jpg" alt="StudySync green mechanical focus timer"></a>
