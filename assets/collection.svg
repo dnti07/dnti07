@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 362" width="1280" height="362" role="img" aria-labelledby="title desc">
+<title id="title">Mohammad Hammad Faridi</title>
+<desc id="desc">Student and independent builder. A brass and mint geometric rosette connects four points of a compass.</desc>
+<defs>
+  <radialGradient id="night" cx=".76" cy=".35" r=".72"><stop stop-color="#1c3940"/><stop offset=".6" stop-color="#0f1e2c"/><stop offset="1" stop-color="#0b1320"/></radialGradient>
+  <linearGradient id="gold"><stop stop-color="#ab8b58"/><stop offset=".4" stop-color="#f0d399"/><stop offset="1" stop-color="#af8454"/></linearGradient>
+  <path id="star" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14Z" fill="#f5dfae"/>
+  <g id="petal"><ellipse rx="62" ry="125"/><ellipse rx="58" ry="128" transform="rotate(4.5)"/><ellipse rx="54" ry="131" transform="rotate(9)"/></g>
+  <g id="fan"><use href="#petal"/><use href="#petal" transform="rotate(15)"/><use href="#petal" transform="rotate(30)"/></g>
+  <g id="ticks" stroke="#c7aa79"><path d="M0 -150v-14"/><path d="M0 -150v-6" transform="rotate(3)"/><path d="M0 -150v-6" transform="rotate(6)"/><path d="M0 -150v-6" transform="rotate(9)"/><path d="M0 -150v-6" transform="rotate(12)"/></g>
+  <g id="quarter"><use href="#ticks"/><use href="#ticks" transform="rotate(15)"/><use href="#ticks" transform="rotate(30)"/><use href="#ticks" transform="rotate(45)"/><use href="#ticks" transform="rotate(60)"/><use href="#ticks" transform="rotate(75)"/></g>
+</defs>
+<rect width="1280" height="362" fill="url(#night)"/>
+<g transform="translate(1034 181)">
+ <g stroke="#d3cdac" fill="none" opacity=".33" stroke-width=".9"><circle r="220"/><circle r="188"/><circle r="146"/><path d="M-255 0H245M0 -180V180" stroke-dasharray="4 5"/><ellipse rx="275" ry="88" transform="rotate(-28)"/></g>
+ <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+ <g fill="none" stroke-width="1.1"><g stroke="url(#gold)"><use href="#fan"/><use href="#fan" transform="rotate(90)"/></g><g stroke="#9bd1bf" opacity=".72"><use href="#fan" transform="rotate(45)"/><use href="#fan" transform="rotate(135)"/></g><circle r="41" stroke="#d7bf89"/><circle r="46" stroke="#79ac9d"/></g>
+ <use href="#star" transform="scale(1.8)"/><use href="#star" x="-193" y="30"/><use href="#star" x="178" y="-118"/>
+</g>
+<g transform="translate(62,0)">
+<g fill="#dfc596" font-family="monospace" font-size="16" letter-spacing="3"><text y="70">INDEPENDENT PROJECTS</text><path d="M285 64h90" stroke="#dfc596"/><text x="393" y="70">VOL. II</text></g>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="80" letter-spacing="-2"><text y="164" fill="#f8f4e9">Mohammad Hammad</text><text y="245" fill="#ebce98" font-style="italic">Faridi.</text></g>
+<text y="309" font-family="Arial, sans-serif" font-size="21" fill="#b8c9d5" letter-spacing=".5">Student  /  Software  /  Research</text>
+</g>
+</svg>
